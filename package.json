@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "dev": "concurrently \"tsc -w\" \"nodemon dist/index.js\""
+  },
+  "devDependencies": {
+    "typescript": "^5.9.2"
+  }
+}
